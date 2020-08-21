@@ -13,6 +13,8 @@ Comandos PBL
 -- [ECOE](https://github.com/publicare/publicare3/wiki/Comando-ECOE)  
 -- [ECO_LIMITE](https://github.com/publicare/publicare3/wiki/Comando-ECO_LIMITE)  
 -- [FILHOS](https://github.com/publicare/publicare3/wiki/Comando-FILHOS)  
+-- [INCLUIR](https://github.com/publicare/publicare3/wiki/Comando-INCLUIR)  
+-- [INCLUIRMENU](https://github.com/publicare/publicare3/wiki/Comando-INCLUIRMENU)  
 -- [LOCALIZAR](https://github.com/publicare/publicare3/wiki/Comando-LOCALIZAR)  
 -- [NAOLOCALIZADO](https://github.com/publicare/publicare3/wiki/Comando-NAOLOCALIZADO)  
 -- [REPETIR](https://github.com/publicare/publicare3/wiki/Comando-REPETIR)  
