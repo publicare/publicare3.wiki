@@ -8,6 +8,7 @@ O conteúdo das páginas é inserido e editado através de um editor próprio e 
 [Macros PBL](https://github.com/publicare/publicare3/wiki/Macros-PBL)  
 
 Comandos PBL  
+-- [ALEATORIO](https://github.com/publicare/publicare3/wiki/Comando-ALEATORIO)  
 -- [ECO](https://github.com/publicare/publicare3/wiki/Comando-ECO)  
 -- [ECOE](https://github.com/publicare/publicare3/wiki/Comando-ECOE)  
 -- [ECO_LIMITE](https://github.com/publicare/publicare3/wiki/Comando-ECO_LIMITE)  
