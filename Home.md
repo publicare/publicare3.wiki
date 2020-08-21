@@ -10,4 +10,12 @@ O conteúdo das páginas é inserido e editado através de um editor próprio e 
 Comandos PBL  
 -- [ECO](https://github.com/publicare/publicare3/wiki/Comando-ECO)  
 -- [ECOE](https://github.com/publicare/publicare3/wiki/Comando-ECOE)  
--- [ECO_LIMITE](https://github.com/publicare/publicare3/wiki/Comando-ECO_LIMITE)
+-- [ECO_LIMITE](https://github.com/publicare/publicare3/wiki/Comando-ECO_LIMITE)  
+-- [FILHOS](https://github.com/publicare/publicare3/wiki/Comando-FILHOS)  
+-- [LOCALIZAR](https://github.com/publicare/publicare3/wiki/Comando-LOCALIZAR)  
+-- [NAOLOCALIZADO](https://github.com/publicare/publicare3/wiki/Comando-NAOLOCALIZADO)  
+-- [REPETIR](https://github.com/publicare/publicare3/wiki/Comando-REPETIR)  
+-- [SE](https://github.com/publicare/publicare3/wiki/Comando-SE)  
+-- [SENAO](https://github.com/publicare/publicare3/wiki/Comando-SENAO)  
+-- [SEMFILHOS](https://github.com/publicare/publicare3/wiki/Comando-SEMFILHOS)  
+-- [VAR](https://github.com/publicare/publicare3/wiki/Comando-VAR)
