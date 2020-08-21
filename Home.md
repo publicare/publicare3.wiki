@@ -4,8 +4,10 @@ O conteúdo das páginas é inserido e editado através de um editor próprio e 
 
 [O que é um sistema de gerenciamento de conteúdo](https://github.com/publicare/publicare3/wiki/O-que-%C3%A9-um-Sistema-de-Gerenciamento-de-Conte%C3%BAdo)  
 [Conceitos](https://github.com/publicare/publicare3/wiki/Conceitos)  
-[A linguagem PBL](https://github.com/publicare/publicare3/wiki/A-linguagem-PBL)
+[A linguagem PBL](https://github.com/publicare/publicare3/wiki/A-linguagem-PBL)  
 [Macros PBL](https://github.com/publicare/publicare3/wiki/Macros-PBL)  
 
 Comandos PBL  
-[ECO](https://github.com/publicare/publicare3/wiki/Comando-ECO)
+-- [ECO](https://github.com/publicare/publicare3/wiki/Comando-ECO)  
+-- [ECOE](https://github.com/publicare/publicare3/wiki/Comando-ECOE)  
+-- [ECO_LIMITE](https://github.com/publicare/publicare3/wiki/Comando-ECO_LIMITE)
